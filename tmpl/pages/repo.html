@@ -32,9 +32,9 @@ ssh {{.MetaData.URL}} ls {{.Name}}</pre>
         <a href="/{{.RepoName}}/{{.Slug}}" class="flex-1 truncate">{{if .Name}}{{.Name}}{{else}}<em>(no title)</em>{{end}}</a>
         {{if gt .NumPatchsets 1}}<code class="text-sm">{{.NumPatchsets}}</code>{{end}}
       </div>
-      <div class="flex items-center gap mono text-sm">
-        <code class="text-sm">{{.Slug}}</code>
-        <span>{{.FormattedDate}}</span>
+      <div class="flex items-center gap mono text-sm" style="min-width: 0;">
+        <code class="text-sm truncate" title="{{.Slug}}">{{.Slug}}</code>
+        <span style="flex-shrink: 0; white-space: nowrap;">{{.FormattedDate}}</span>
       </div>
     </div>
     {{else}}
