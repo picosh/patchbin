@@ -20,8 +20,6 @@ Checkout the latest patchset from a patch request:
 
 ```
 ssh {url} pull {repo}:{slug} | git am -3
-# or shorthand:
-ssh {url} {repo}:{slug}.patch | git am -3
 ```
 
 View PR metadata and discussion:
@@ -50,10 +48,6 @@ git format-patch main --stdout | ssh {url} {repo}:{slug}
 - `pull {repo}:{slug} [rev]` - print mbox patchset for checkout (pipes to git am)
   ```
   ssh {url} pull {repo}:{slug} | git am -3
-  ```
-- `{repo}:{slug}.patch` - shorthand to pull latest patchset
-  ```
-  ssh {url} {repo}:{slug}.patch | git am -3
   ```
 
 ### show - view PR summary
